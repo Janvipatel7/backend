@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+
+<body>
+    <div align="center">
+        <h1 class="mt-5 mb-2"> <%= editStudent ? "Edit Form" : "Student Form" %></h1>
+
+        <form action="/<%= editStudent ? 'edit-student'  : 'add-student' %>" method="post">
+            <div class="mb-3">
+                <label for="id"> ID :</label>
+                <input type=`<%= editStudent ? "hidden" : "number" %>` name="id" value="<%= editStudent?.id %>">
+            </div>
+            <div class="mb-3">
+                <label for="name"> Name :</label>
+                <input type="text" name="name" value="<%= editStudent?.name %>">
+            </div>
+            <div class="mb-3">
+                <label for="grId"> GRID :</label>
+                <input type="number" name="grId" value="<%= editStudent?.grId %>">
+            </div>
+            <div class="mb-3">
+                <label for="age"> Age :</label>
+                <input type="number" name="age" value="<%= editStudent?.age %>">
+            </div>
+            <div class="mb-3">
+                <label for="course"> Course :</label>
+                <select name="course" id="course">
+                    <option value="">Select Any Option</option>
+                    <option <%= editStudent?.course ==  "FSD" ? "selected" : "" %> value="FSD">FSD</option>
+                    <option <%= editStudent?.course == "UI-UX"  ? "selected" : ""%> value="UI-UX">UI UX</option>
+                    <option <%= editStudent?.course == "Cyber-Security" ?  "selected" : "" %> value="Cyber-Security">Cyber Security</option>
+                    <option <%= editStudent?.course == "AI-ML" ?  "selected" : "" %> value="AI-ML">AI ML</option>
+                </select>
+            </div>
+            <button >Submit</button>
+        </form>
+    </div>
+</body>
+</html>
