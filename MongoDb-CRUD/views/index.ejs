@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Student Form</h1>
+    <br>
+    <form action="/add-student" method="post">
+        <div>
+            <label for="name">Name :</label>
+            <input type="text" id="name" name="name">
+        </div>
+        <br>
+         <div>
+            <label for="age">Age :</label>
+            <input type="number" id="age" name="age">
+        </div>
+        <br>
+         <div>
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email">
+        </div>
+        <br>
+         <div>
+            <label for="city">City :</label>
+            <select name="city" id="city">
+                <option value=""></option>
+                <option value="1">Surat</option>
+                <option value="2">Ahemdabad</option>
+                <option value="3">Rajkot</option>
+                <option value="4">Vapi</option>
+                <option value="5">Vadodra</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <button>Submit</button>
+        </div>
+    </form>
+</body>
+
+</html>
