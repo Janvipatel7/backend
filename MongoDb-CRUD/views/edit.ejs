@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+</head>
+
+<body>
+    <section class="container mx-auto" align="center">
+        <h1>Edit Student</h1>
+        <div>
+            <form action="/edit-student/<%= std._id %>" method="post">
+                <div class="my-3">
+                    <label for="name">Name :</label>
+                    <input type="text" id="name" name="name" value="<%= std.name %>">
+                </div>
+                <div class="my-3">
+                    <label for="age">Age :</label>
+                    <input type="number" id="age" name="age" value="<%= std.age %>">
+                </div>
+                <div class="my-3">
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" value="<%= std.email %>">
+                </div>
+                <div class="my-3">
+                    <label for="city">City :</label>
+                    <select name="city" id="city">
+                        <option value="">Select Any City</option>
+                        <option <%= std.city == "Surat"  ? "selected" : "" %> value="Surat">Surat</option>
+                        <option <%= std.city == "Ahemdabad" ? "selected" : "" %> value="Ahemdabad">Ahemdabad</option>
+                        <option <%= std.city == "Rajkot" ? "selected" : "" %> value="Rajkot">Rajkot</option>
+                        <option <%= std.city == "Vapi" ? "selected" : ""  %> value="Vapi">Vapi</option>
+                        <option <%= std.city == "Vadodra" ? "selected" : "" %> value="Vadodra">Vadodra</option>
+                    </select>
+                </div>
+                <div class="my-3">
+                    <button>Submit</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+  
+</body>
+
+</html>
